@@ -1,0 +1,60 @@
+==================================================
+RAPPORT DE CONFIGURATION - POSTE DE TRAVAIL LINUX
+Module Commun — Séance 0 — D-CLIC Djibouti
+==================================================
+
+Nom complet : dayib moussa hassan
+Date du TP  : 14/11/2026
+
+--------------------------------------------------
+1. IDENTIFICATION DE LA MACHINE
+--------------------------------------------------
+Hostname    : dclic-djibouti
+Utilisateur : apprenant
+
+--------------------------------------------------
+2. ADRESSE IP
+--------------------------------------------------
+Adresse IP (relevée avec ip a) : 192.168.138.133
+Interface réseau                : ens33
+
+--------------------------------------------------
+3. TEST DE CONNECTIVITÉ (depuis Windows)
+--------------------------------------------------
+Commande utilisée : ping 192.168.138.133
+Paquets envoyés   : 4 packets
+Paquets reçus     : 4 packets
+Paquets perdus    : 0 (perte %
+
+--------------------------------------------------
+4. CONNEXION SSH
+--------------------------------------------------
+Commande utilisée :  ssh apprenant@192.168.138.133$$
+
+--------------------------------------------------
+5. VARIABLES D'ENVIRONNEMENT
+--------------------------------------------------
+$USER  = apprenant
+$HOME  = /home/apprenant
+$SHELL = /bin/bash
+$PS1   = \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$
+
+--------------------------------------------------
+6. PERSONNALISATION DU PROMPT
+--------------------------------------------------
+Ligne ajoutée dans ~/.bashrc :
+ export PS1='\u@\h:\w\$ '
+
+--------------------------------------------------
+7. RACCOURCIS CLAVIER LES PLUS UTILES
+--------------------------------------------------
+1. CTR+C : interrompt la commande en cours
+2. CTR+L : effacer l ecran
+3. CTR + D :  place le curseur en debut de ligne
+
+--------------------------------------------------
+8. CONCLUSION
+--------------------------------------------------
+<ce cours m a  appris comment configurer linux  ,j ai appris comment se connecter linux depuis Windows en utilisant la commande SSH   j ai appris a  afficher   beaucoup informations  a savoir afficher l adresse ip etc en utilisnat la commande ip a, ce scenario m as appris a identifier la machine en appliquant la commande hostname,j ai appris également comment pinger pour savoir si Windows et linux communiquernt,  j ai decouvert egalement comment a utiliser les variables d environnement et aussi les différents raccourcis les plus utilises   
+
+scp C:\S0\* apprenant@192.168.138.133:~/

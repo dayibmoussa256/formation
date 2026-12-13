@@ -1,0 +1,43 @@
+==================================================
+RAPPORT D'EXPLORATION — SERVEUR LINUX
+Module Commun — Séance 1 — D-CLIC Djibouti
+TP-L1 : Exploration d'un serveur Linux (FDJ — Caisse de Dépôts et Consignation)
+==================================================
+
+Nom et prénom : <À COMPLÉTER — Prénom NOM>
+Date du TP    : <À COMPLÉTER — JJ/MM/AAAA>
+
+--------------------------------------------------
+1. IDENTIFICATION DE LA MACHINE (cf. Étape 3 du TP)
+--------------------------------------------------
+Nom de la machine   : <À COMPLÉTER>
+Utilisateur courant : <À COMPLÉTER>
+
+--------------------------------------------------
+2. RÔLE DES RÉPERTOIRES (cf. Étape 2 du TP)
+--------------------------------------------------
+/etc  : <À COMPLÉTER>
+/var  : <À COMPLÉTER>
+/home : <À COMPLÉTER>
+/srv  : <À COMPLÉTER>
+
+--------------------------------------------------
+3. TROIS COMMANDES UTILISÉES ET CE QU'ELLES M'ONT APPRIS
+   (cf. Étape 5 du TP, point 5)
+--------------------------------------------------
+1. <commande> : <À COMPLÉTER>
+2. <commande> : <À COMPLÉTER>
+3. <commande> : <À COMPLÉTER>
+
+--------------------------------------------------
+4. ESPACE DE TRAVAIL (cf. Étapes 1 et 4 du TP)
+--------------------------------------------------
+Arborescence créée                : <À COMPLÉTER>
+Fichiers copiés dans exploration/ : <À COMPLÉTER>
+
+--------------------------------------------------
+5. CONCLUSION (cf. Étape 5 du TP, point 6)
+--------------------------------------------------
+<À COMPLÉTER>
+
+

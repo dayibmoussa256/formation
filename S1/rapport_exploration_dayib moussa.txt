@@ -1,0 +1,45 @@
+==================================================
+RAPPORT D'EXPLORATION — SERVEUR LINUX
+Module Commun — Séance 1 — D-CLIC Djibouti
+TP-L1 : Exploration d'un serveur Linux (FDJ — Caisse de Dépôts et Consignation)
+==================================================
+
+Nom et prénom : Dayib moussa hassan
+Date du TP    : 19/11/26
+
+--------------------------------------------------
+1. IDENTIFICATION DE LA MACHINE (cf. Étape 3 du TP)
+--------------------------------------------------
+Nom de la machine   : dclic-djibouti
+Utilisateur courant : apprenant
+
+--------------------------------------------------
+2. RÔLE DES RÉPERTOIRES (cf. Étape 2 du TP)
+--------------------------------------------------
+/etc  :  fichier de configuration  systeme
+/var  : donnees variables :los(/var/log=,bases, mails
+/home :répertoires personnels des utilisateurs
+/srv  : donnees des services hebergés(web,ftp)
+
+--------------------------------------------------
+3. TROIS COMMANDES UTILISÉES ET CE QU'ELLES M'ONT APPRIS
+   (cf. Étape 5 du TP, point 5)
+--------------------------------------------------
+1. mkdir -p a/b : a créer une arborescence complete en une commande 
+2. touch  : avce cette commande j ai appris un fichier
+3. cat  : pour afficher le contenu d un fichier
+
+--------------------------------------------------
+4. ESPACE DE TRAVAIL (cf. Étapes 1 et 4 du TP)
+--------------------------------------------------
+Arborescence créée                : mkdir -p ~/dclic/tp-l1/exploration/logs/rapport
+Fichiers copiés dans exploration/ : cp /etc/hostname ~/dclic/tp-l1/exploration/
+                                   cp /etc/hosts ~/dclic/tp-l1/exploration/
+                                    cp /etc/passwd ~/dclic/tp-l1/exploration/
+
+--------------------------------------------------
+5. CONCLUSION (cf. Étape 5 du TP, point 6)
+--------------------------------------------------
+ ce TP m as appris  a decouvrir des répertoires  et leurs roles ainsi leurs contenu a savoir /etc ,/var, /log , /src ..etc .j ai appris aussi comment créer des dossier et des fichier et également leurs deplacement et copier d un repertoire a un autre ,par exemple j ai appris la commande mkdir -p a/b/c qui permet de créer une arborescence en une commande .
+
+
